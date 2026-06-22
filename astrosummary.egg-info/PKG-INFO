@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: astrosummary
+Version: 0.1.0
+Summary: Summarize astrophotography LIGHT frames by filter and date
+Requires-Python: >=3.10

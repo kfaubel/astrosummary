@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astrosummary"
+version = "0.1.0"
+description = "Summarize astrophotography LIGHT frames by filter and date"
+requires-python = ">=3.10"
+
+[project.scripts]
+astrosummary = "astrosummary:main"
+
+[tool.setuptools]
+py-modules = ["astrosummary"]

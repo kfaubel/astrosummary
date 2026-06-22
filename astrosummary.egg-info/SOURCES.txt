@@ -1,0 +1,8 @@
+README.md
+astrosummary.py
+pyproject.toml
+astrosummary.egg-info/PKG-INFO
+astrosummary.egg-info/SOURCES.txt
+astrosummary.egg-info/dependency_links.txt
+astrosummary.egg-info/entry_points.txt
+astrosummary.egg-info/top_level.txt
